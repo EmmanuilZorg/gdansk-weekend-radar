@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "28.11.2026, 21:05",
+    "lastChecked": "29.11.2026, 08:29",
     "weekend": "28–29 ноября 2026 и 5–6 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
-    "sourcesChecked": 13,
-    "newEvents": 0,
+    "sourcesChecked": 11,
+    "newEvents": 1,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -24,18 +24,8 @@
       },
       {
         "name": "Informator Pomorza",
-        "status": 200,
-        "parser": "informator-discovery"
-      },
-      {
-        "name": "Informator Pomorza — 28–29 ноября 2026",
-        "status": "not-published",
-        "parser": "informator-discovery"
-      },
-      {
-        "name": "Informator Pomorza — 5–6 декабря 2026",
-        "status": "not-published",
-        "parser": "informator-discovery"
+        "status": "error",
+        "error": "TypeError: fetch failed"
       },
       {
         "name": "Trojmiasto events",
@@ -49,7 +39,7 @@
       },
       {
         "name": "Eventbrite — события в Gdańsk",
-        "status": 200,
+        "status": 405,
         "parser": "eventbrite-local-only"
       },
       {
@@ -496,6 +486,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Swiatlosc-ze-swiatlosci-Koncert-z-dyrygentem-goscinnym-Stephenem-Laytonem,w,43869"
+    },
+    {
+      "id": "auto-af8f5a0252dcc71aa5fc38b2",
+      "title": "Ralph Kaminski - Góra",
+      "date": "2026-12-05",
+      "time": "20:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Ralph-Kaminski-Gora,w,43937"
     },
     {
       "id": "auto-1666767b1a3ab47c80a5fe49",
