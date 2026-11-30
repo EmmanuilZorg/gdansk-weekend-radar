@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "29.11.2026, 21:33",
-    "weekend": "28–29 ноября 2026 и 5–6 декабря 2026",
+    "lastChecked": "30.11.2026, 09:26",
+    "weekend": "5–6 декабря 2026 и 12–13 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
     "sourcesChecked": 13,
-    "newEvents": 0,
+    "newEvents": 2,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -28,12 +28,12 @@
         "parser": "informator-discovery"
       },
       {
-        "name": "Informator Pomorza — 28–29 ноября 2026",
+        "name": "Informator Pomorza — 5–6 декабря 2026",
         "status": "not-published",
         "parser": "informator-discovery"
       },
       {
-        "name": "Informator Pomorza — 5–6 декабря 2026",
+        "name": "Informator Pomorza — 12–13 декабря 2026",
         "status": "not-published",
         "parser": "informator-discovery"
       },
@@ -70,376 +70,15 @@
       },
       {
         "name": "Закрытый Telegram-канал — пост 14190",
-        "status": 200,
+        "status": "manual-interaction-required",
         "parser": "telegram-mtproto",
-        "events": 1
+        "events": 0
       }
     ],
-    "targetWeekend": "2026-11-28 / 2026-11-29 / 2026-12-05 / 2026-12-06",
-    "removedEvents": 0
+    "targetWeekend": "2026-12-05 / 2026-12-06 / 2026-12-12 / 2026-12-13",
+    "removedEvents": 19
   },
   "events": [
-    {
-      "id": "auto-1e77e6cd014e4f8f3e35bfd5",
-      "title": "Zrób sobie przerwę na zdrowie: bezpłatne badania kręgosłupa",
-      "date": "2026-11-28",
-      "time": "10:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Zrob-sobie-przerwe-na-zdrowie-bezplatne-badania-kregoslupa,w,43965"
-    },
-    {
-      "id": "auto-3a0661f100a115bd771c8f9a",
-      "title": "Bezpłatna joga dla seniorów",
-      "date": "2026-11-28",
-      "time": "16:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Bezplatna-joga-dla-seniorow,w,43918"
-    },
-    {
-      "id": "auto-944a732b71c541eee299a6c3",
-      "title": "Janion. Seminarium. Spotkania performatywne",
-      "date": "2026-11-28",
-      "time": "17:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Janion-Seminarium-Spotkania-performatywne,w,43923"
-    },
-    {
-      "id": "telegram-1001596565827-181212-2026-11-28",
-      "title": "Сексоголики, асексуалы, фетишисты и экспериментаторы, общий сбор!",
-      "date": "2026-11-28",
-      "time": "19:00",
-      "place": "Gdańsk / Trójmiasto",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "Telegram",
-        "автосбор"
-      ],
-      "description": "Сексоголики, асексуалы, фетишисты и экспериментаторы, общий сбор! Это Чёрное Круженое - комедийное шоу, где мы разговариваем только о сексе и популяризируем половое воспитание для взрослых. Для вас новые истории, отзывы и вопросы о секс кейсах от которых зашевелятся волосы или места, где они были. Также мы зачитаем анонимные вопросы от зрителей шоу из красных конвертов. Супер гость шоу - Зоя Пришивалко: сексолог, блогер и просто невероятная женщина! Все гости получают на входе черную кружевную маску в подарок. Следите за нашими новостями на странице в Инстаграм black.lace.comedy и YouTube Черное Кружевное 🗓️ 28.11.2026 🕖 19:00 (двери открыты м 18:30) 🎙️ Velvet karaoke club 📍 Wajdeloty 13, Gdańsk 🎟️ Билеты 50 zł по ссылке👇 https://blacklacecomedy.com",
-      "source": "https://t.me/c/596565827/181212"
-    },
-    {
-      "id": "telegram-1001596565827-182551-2026-11-28",
-      "title": "Черное Кружевное это комеди шоу популяризирующее половое воспитание для взрослых",
-      "date": "2026-11-28",
-      "time": "19:00",
-      "place": "Gdańsk / Trójmiasto",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "Telegram",
-        "автосбор"
-      ],
-      "description": "Черное Кружевное это комеди шоу популяризирующее половое воспитание для взрослых Следите за нашими новостями на странице в Инстаграм black.lace.comedy и YouTube \"Черное Кружевное\" 🗓️ 28.11.2026 🕖 19:00 (двери открыты с 18:30) 🎙️ Velvet karaoke club 📍 Wajdeloty 13, Gdańsk 🎟️ Билеты 50 zł по ссылке👇 https://blacklacecomedy.com",
-      "source": "https://t.me/c/596565827/182551"
-    },
-    {
-      "id": "auto-4b591061b928f3faa5cd181b",
-      "title": "Premiera spektaklu \"Testament psa\"",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Premiera-spektaklu-Testament-psa,w,43956"
-    },
-    {
-      "id": "auto-800f6cc240a88eaafaaf0bc2",
-      "title": "Andrzejkowa Potańcówka",
-      "date": "2026-11-28",
-      "time": "21:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Andrzejkowa-Potancowka,w,43935"
-    },
-    {
-      "id": "auto-dbc986e47fc329a01f8a7ff2",
-      "title": "Międzynarodowy Bałtycki Konkurs Pianistyczny",
-      "date": "2026-11-28",
-      "time": "уточняется",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Miedzynarodowy-Baltycki-Konkurs-Pianistyczny,w,43889"
-    },
-    {
-      "id": "auto-ffdcf3d0ef1a2bca0d7f5a89",
-      "title": "Gdańsk do odkrycia: Wielka gra z książką",
-      "date": "2026-11-29",
-      "time": "11:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Gdansk-do-odkrycia-Wielka-gra-z-ksiazka,w,43878"
-    },
-    {
-      "id": "auto-0efadef10e32ee9fe8ded751",
-      "title": "Ucieczka z dosłowności: DoWolności",
-      "date": "2026-11-29",
-      "time": "11:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Ucieczka-z-doslownosci-DoWolnosci,w,43873"
-    },
-    {
-      "id": "auto-596dea888ddcfb1dd5c5b5a5",
-      "title": "Hala Rodzinnie. Kreatywne Warsztaty dla Dzieci",
-      "date": "2026-11-29",
-      "time": "11:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Hala-Rodzinnie-Kreatywne-Warsztaty-dla-Dzieci,w,43953"
-    },
-    {
-      "id": "auto-9d8f75bd8b096a153dc269e3",
-      "title": "10. Festiwal Filmów Studenckich Cinerama Fest",
-      "date": "2026-11-29",
-      "time": "15:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/10-Festiwal-Filmow-Studenckich-Cinerama-Fest,w,43868"
-    },
-    {
-      "id": "auto-8000effeea2d306c5084e086",
-      "title": "Koncert Wiedeński — W Krainie Czardasza 2",
-      "date": "2026-11-29",
-      "time": "16:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Koncert-Wiedenski-W-Krainie-Czardasza-2,w,43794"
-    },
-    {
-      "id": "auto-81da22aed0821e663c71463f",
-      "title": "Koncert Andrzejkowy",
-      "date": "2026-11-29",
-      "time": "16:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Koncert-Andrzejkowy,w,43888"
-    },
-    {
-      "id": "auto-72f9a4ad98a4246404f9c369",
-      "title": "Aukcja Młodej Sztuki",
-      "date": "2026-11-29",
-      "time": "17:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Aukcja-Mlodej-Sztuki,w,43761"
-    },
-    {
-      "id": "auto-1c5131d23c212d8ad1d93dc0",
-      "title": "Aukcja Przelew Sztuki",
-      "date": "2026-11-29",
-      "time": "17:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Aukcja-Przelew-Sztuki,w,43946"
-    },
-    {
-      "id": "auto-caa0b5f7080aff565845964d",
-      "title": "IX Pomorski Salon Ambientu",
-      "date": "2026-11-29",
-      "time": "18:30",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/IX-Pomorski-Salon-Ambientu,w,43928"
-    },
-    {
-      "id": "auto-3a7bee2d93e4d4e81e531ada",
-      "title": "7. Festiwal Cinematika",
-      "date": "2026-11-29",
-      "time": "19:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/7-Festiwal-Cinematika,w,43820"
-    },
-    {
-      "id": "auto-3ca60f7593c7ad96551e1248",
-      "title": "7. FESTIWAL CINEMATIKA – MUZYKA FILMOWA + KINO",
-      "date": "2026-11-29",
-      "time": "уточняется",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/7-FESTIWAL-CINEMATIKA-MUZYKA-FILMOWA-KINO,w,43820"
-    },
     {
       "id": "auto-fbb7830c5246b1f520949294",
       "title": "Mikołajki w Kinie IKM: Ryjówka Przeznaczenia",
@@ -800,6 +439,44 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/35-Euroshorts-2026,w,43919"
+    },
+    {
+      "id": "auto-69ca255ccd1eef0f31507e4b",
+      "title": "Bye, Bye Butterfly. Favola in musica",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Bye-Bye-Butterfly-Favola-in-musica,w,43929"
+    },
+    {
+      "id": "auto-99691317619fa0e5a93905f9",
+      "title": "Spektakl Teatru Avatar „Opowieść Wigilijna” w Gdańskim Teatrze Szekspirowskim",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Spektakl-Teatru-Avatar-Opowiesc-Wigilijna-w-Gdanskim-Teatrze-Szekspirowskim,w,43844"
     }
   ]
 }
