@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastChecked": "30.11.2026, 09:26",
+    "lastChecked": "01.12.2026, 03:07",
     "weekend": "5–6 декабря 2026 и 12–13 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
@@ -76,7 +76,7 @@
       }
     ],
     "targetWeekend": "2026-12-05 / 2026-12-06 / 2026-12-12 / 2026-12-13",
-    "removedEvents": 19
+    "removedEvents": 0
   },
   "events": [
     {
@@ -441,6 +441,25 @@
       "source": "https://www.gdansk.pl/wydarzenia/35-Euroshorts-2026,w,43919"
     },
     {
+      "id": "auto-8964e5161a5c44c188e5de0e",
+      "title": "Alicja Majewska & Włodzimierz Korcz",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Alicja-Majewska-Wlodzimierz-Korcz,w,43974"
+    },
+    {
       "id": "auto-69ca255ccd1eef0f31507e4b",
       "title": "Bye, Bye Butterfly. Favola in musica",
       "date": "2026-12-12",
@@ -477,6 +496,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Spektakl-Teatru-Avatar-Opowiesc-Wigilijna-w-Gdanskim-Teatrze-Szekspirowskim,w,43844"
+    },
+    {
+      "id": "auto-4c6295f4caee9047e3829022",
+      "title": "Pójdźmy wszyscy! - wspólne kolędowanie",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Pojdzmy-wszyscy-wspolne-koledowanie,w,43977"
     }
   ]
 }
