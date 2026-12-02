@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "01.12.2026, 03:07",
+    "lastChecked": "02.12.2026, 03:35",
     "weekend": "5–6 декабря 2026 и 12–13 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
     "sourcesChecked": 13,
-    "newEvents": 2,
+    "newEvents": 11,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -99,6 +99,82 @@
       "source": "https://www.gdansk.pl/wydarzenia/Mikolajki-w-Kinie-IKM-Ryjowka-Przeznaczenia,w,43955"
     },
     {
+      "id": "auto-e7f76e8d7328a964ba054b5d",
+      "title": "Spotkanie ze Świętym Mikołajem w Hali Targowej",
+      "date": "2026-12-05",
+      "time": "12:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Spotkanie-ze-Swietym-Mikolajem-w-Hali-Targowej,w,43979"
+    },
+    {
+      "id": "auto-c5e600585e18323a57b0e97c",
+      "title": "Ozdoby świąteczne na podłaźniczkę",
+      "date": "2026-12-05",
+      "time": "12:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Ozdoby-swiateczne-na-podlazniczke,w,43999"
+    },
+    {
+      "id": "auto-11b70bd9a0fadb9444adf0d5",
+      "title": "Warsztaty mikołajkowe",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Warsztaty-mikolajkowe,w,43981"
+    },
+    {
+      "id": "auto-81c7bd0be625433042cb864e",
+      "title": "Gdańska Choinka",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Gdanska-Choinka,w,43982"
+    },
+    {
       "id": "auto-e1776f09738c9be557b23d23",
       "title": "JANUSZ RADEK – SERWUS MADONNA",
       "date": "2026-12-05",
@@ -116,6 +192,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/JANUSZ-RADEK-SERWUS-MADONNA,w,43818"
+    },
+    {
+      "id": "auto-d181b7ecc724a9bc43ad12c9",
+      "title": "Kino IKM: Przez ścianę",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Kino-IKM-Przez-sciane,w,44000"
     },
     {
       "id": "auto-8e38ebd39f963905eeef3b46",
@@ -249,6 +344,44 @@
       ],
       "description": "✨ СЕНСОРНАЯ ПЕРЕЗАГРУЗКА ✨ Приглашаею на уютную женскую встречу в компании интегративного нутрициолога и ароматерапевта! Поговорим об анатомии удовольствия и попробуем разобраться, где же находится та самая «панель управления» нашим восприятием жизни. Разбудим все пять чувств с помощью простых, но действенных сенсорных практик. Минимум теории — максимум ощущений и открытий! ☕️ Вас ждут праздничная атмосфера, душевные разговоры, полезные вкусняшки и согревающие напитки. Не обойдётся и без приятных бонусов! Порадуйте своего внутреннего ребёнка и откройте привычный мир заново! 💫 📅 Дата: 6 декабря 2026 года ⏰️ Время: 12:00 📍 Место: Łódzka 65, Gdańsk 🎟 Стоимость участия: 150 zł 📩 Запись в личных сообщениях Встреча камерная, количество мест ограничено!",
       "source": "https://t.me/c/596565827/182320"
+    },
+    {
+      "id": "auto-4cd19a1710bb4d5e06cbdc87",
+      "title": "Spotkanie ze Świętym Mikołajem w Hali Targowej",
+      "date": "2026-12-06",
+      "time": "12:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Spotkanie-ze-Swietym-Mikolajem-w-Hali-Targowej,w,43979"
+    },
+    {
+      "id": "auto-4ba94271873ed1694730d169",
+      "title": "Dekorowanie pierników",
+      "date": "2026-12-06",
+      "time": "12:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Dekorowanie-piernikow,w,43983"
     },
     {
       "id": "auto-492759c71729b0763a25d071",
@@ -441,6 +574,63 @@
       "source": "https://www.gdansk.pl/wydarzenia/35-Euroshorts-2026,w,43919"
     },
     {
+      "id": "auto-a468e6f8a5c275488fc420df",
+      "title": "Weekend mikołajkowy w Windzie",
+      "date": "2026-12-06",
+      "time": "уточняется",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Weekend-mikolajkowy-w-Windzie,w,43980"
+    },
+    {
+      "id": "auto-ba20794a72020457a274c9b8",
+      "title": "Ozdoby świąteczne na podłaźniczkę",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Ozdoby-swiateczne-na-podlazniczke,w,43999"
+    },
+    {
+      "id": "auto-85c06b8cbed89f726ad95b7b",
+      "title": "Świąteczne dekorowanie pierników",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Swiateczne-dekorowanie-piernikow,w,43986"
+    },
+    {
       "id": "auto-8964e5161a5c44c188e5de0e",
       "title": "Alicja Majewska & Włodzimierz Korcz",
       "date": "2026-12-12",
@@ -477,6 +667,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Bye-Bye-Butterfly-Favola-in-musica,w,43929"
+    },
+    {
+      "id": "auto-7735116878b3797e63190a18",
+      "title": "Rozświetl święta",
+      "date": "2026-12-13",
+      "time": "12:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Rozswietl-swieta,w,43987"
     },
     {
       "id": "auto-99691317619fa0e5a93905f9",
