@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "03.12.2026, 08:25",
+    "lastChecked": "04.12.2026, 08:57",
     "weekend": "5–6 декабря 2026 и 12–13 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
     "sourcesChecked": 13,
-    "newEvents": 6,
+    "newEvents": 8,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -49,7 +49,7 @@
       },
       {
         "name": "Eventbrite — события в Gdańsk",
-        "status": 200,
+        "status": 405,
         "parser": "eventbrite-local-only"
       },
       {
@@ -116,6 +116,44 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Mikolajki-w-Kinie-IKM-Ryjowka-Przeznaczenia,w,43955"
+    },
+    {
+      "id": "auto-0b4eccd3db3e998a4da6c5a3",
+      "title": "Mikołajki w CH Osowa",
+      "date": "2026-12-05",
+      "time": "11:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Mikolajki-w-CH-Osowa,w,44046"
+    },
+    {
+      "id": "auto-c9a8b2e704a4768e46f0d880",
+      "title": "Kierunek: Francja!",
+      "date": "2026-12-05",
+      "time": "11:30",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Kierunek-Francja,w,44035"
     },
     {
       "id": "auto-e7f76e8d7328a964ba054b5d",
@@ -384,6 +422,25 @@
       "source": "https://www.gdansk.pl/wydarzenia/Zimowe-Klimaty,w,43950"
     },
     {
+      "id": "auto-e6264a4ae8260129b6639088",
+      "title": "Mikołajki w CH Osowa",
+      "date": "2026-12-06",
+      "time": "11:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Mikolajki-w-CH-Osowa,w,44046"
+    },
+    {
       "id": "telegram-1001596565827-182320-2026-12-06",
       "title": "✨ СЕНСОРНАЯ ПЕРЕЗАГРУЗКА ✨",
       "date": "2026-12-06",
@@ -631,6 +688,25 @@
       "source": "https://www.gdansk.pl/wydarzenia/Basn-na-Cztery-Smyczki-Dziadek-do-Orzechow,w,44020"
     },
     {
+      "id": "auto-b4e2a515702b78eeb7615c69",
+      "title": "Szukamy stajenki",
+      "date": "2026-12-06",
+      "time": "17:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Szukamy-stajenki,w,44042"
+    },
+    {
       "id": "auto-6219f6aea8eaf2e0e6d38199",
       "title": "Mikołajkowa Aukcja Charytatywna ASP \"Razem możemy więcej\"",
       "date": "2026-12-06",
@@ -707,6 +783,25 @@
       "source": "https://www.gdansk.pl/wydarzenia/Weekend-mikolajkowy-w-Windzie,w,43980"
     },
     {
+      "id": "auto-06c83337f1c5cb8d9fc7504b",
+      "title": "Mikołajki w Kinie IKM",
+      "date": "2026-12-06",
+      "time": "уточняется",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Mikolajki-w-Kinie-IKM,w,44044"
+    },
+    {
       "id": "auto-ba20794a72020457a274c9b8",
       "title": "Ozdoby świąteczne na podłaźniczkę",
       "date": "2026-12-12",
@@ -726,6 +821,44 @@
       "source": "https://www.gdansk.pl/wydarzenia/Ozdoby-swiateczne-na-podlazniczke,w,43999"
     },
     {
+      "id": "auto-107b2d9df35a4d5c89c3ac83",
+      "title": "Stan wojenny we wspomnieniach internowanych",
+      "date": "2026-12-12",
+      "time": "12:30",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Stan-wojenny-we-wspomnieniach-internowanych,w,44027"
+    },
+    {
+      "id": "auto-49dbb6406b3db8d46ae3a64d",
+      "title": "Odznaka Solidarności i Praw Człowieka ECS",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Odznaka-Solidarnosci-i-Praw-Czlowieka-ECS,w,44028"
+    },
+    {
       "id": "auto-85c06b8cbed89f726ad95b7b",
       "title": "Świąteczne dekorowanie pierników",
       "date": "2026-12-12",
@@ -743,6 +876,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Swiateczne-dekorowanie-piernikow,w,43986"
+    },
+    {
+      "id": "auto-03dbc320caac5649d9053079",
+      "title": "Solidarność ziemi łódzkiej",
+      "date": "2026-12-12",
+      "time": "17:30",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Solidarnosc-ziemi-lodzkiej,w,44030"
     },
     {
       "id": "auto-8964e5161a5c44c188e5de0e",
