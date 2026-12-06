@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "05.12.2026, 21:31",
+    "lastChecked": "06.12.2026, 08:36",
     "weekend": "5–6 декабря 2026 и 12–13 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
     "sourcesChecked": 13,
-    "newEvents": 0,
+    "newEvents": 3,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -954,6 +954,25 @@
       "source": "https://www.gdansk.pl/wydarzenia/Rozswietl-swieta,w,43987"
     },
     {
+      "id": "auto-4bfd56b75397cb74ceacd94a",
+      "title": "Klasyka na Ołowiance: Muzyczny dialog",
+      "date": "2026-12-13",
+      "time": "12:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Klasyka-na-Olowiance-Muzyczny-dialog,w,44006"
+    },
+    {
       "id": "auto-99691317619fa0e5a93905f9",
       "title": "Spektakl Teatru Avatar „Opowieść Wigilijna” w Gdańskim Teatrze Szekspirowskim",
       "date": "2026-12-13",
@@ -990,6 +1009,44 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Pojdzmy-wszyscy-wspolne-koledowanie,w,43977"
+    },
+    {
+      "id": "auto-ef1a6cccd6860ace73875c38",
+      "title": "Silni '81",
+      "date": "2026-12-13",
+      "time": "17:30",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Silni-81,w,44026"
+    },
+    {
+      "id": "auto-f09d40c7b680d5a4cc9a9c47",
+      "title": "Gdańska premiera spektaklu \"fotoalbum\"",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Gdanska-premiera-spektaklu-fotoalbum,w,44040"
     }
   ]
 }
