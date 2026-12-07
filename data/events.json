@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "06.12.2026, 21:33",
-    "weekend": "5–6 декабря 2026 и 12–13 декабря 2026",
+    "lastChecked": "07.12.2026, 09:16",
+    "weekend": "12–13 декабря 2026 и 19–20 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
     "sourcesChecked": 13,
-    "newEvents": 0,
+    "newEvents": 3,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -28,12 +28,12 @@
         "parser": "informator-discovery"
       },
       {
-        "name": "Informator Pomorza — 5–6 декабря 2026",
+        "name": "Informator Pomorza — 12–13 декабря 2026",
         "status": "not-published",
         "parser": "informator-discovery"
       },
       {
-        "name": "Informator Pomorza — 12–13 декабря 2026",
+        "name": "Informator Pomorza — 19–20 декабря 2026",
         "status": "not-published",
         "parser": "informator-discovery"
       },
@@ -75,732 +75,10 @@
         "events": 0
       }
     ],
-    "targetWeekend": "2026-12-05 / 2026-12-06 / 2026-12-12 / 2026-12-13",
-    "removedEvents": 0
+    "targetWeekend": "2026-12-12 / 2026-12-13 / 2026-12-19 / 2026-12-20",
+    "removedEvents": 38
   },
   "events": [
-    {
-      "id": "auto-c09d1a7739e2249284db149d",
-      "title": "Mikołajkowy Festiwal Squishy",
-      "date": "2026-12-05",
-      "time": "10:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Mikolajkowy-Festiwal-Squishy,w,44019"
-    },
-    {
-      "id": "auto-fbb7830c5246b1f520949294",
-      "title": "Mikołajki w Kinie IKM: Ryjówka Przeznaczenia",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Mikolajki-w-Kinie-IKM-Ryjowka-Przeznaczenia,w,43955"
-    },
-    {
-      "id": "auto-0b4eccd3db3e998a4da6c5a3",
-      "title": "Mikołajki w CH Osowa",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Mikolajki-w-CH-Osowa,w,44046"
-    },
-    {
-      "id": "auto-c9a8b2e704a4768e46f0d880",
-      "title": "Kierunek: Francja!",
-      "date": "2026-12-05",
-      "time": "11:30",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Kierunek-Francja,w,44035"
-    },
-    {
-      "id": "auto-e7f76e8d7328a964ba054b5d",
-      "title": "Spotkanie ze Świętym Mikołajem w Hali Targowej",
-      "date": "2026-12-05",
-      "time": "12:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Spotkanie-ze-Swietym-Mikolajem-w-Hali-Targowej,w,43979"
-    },
-    {
-      "id": "auto-c5e600585e18323a57b0e97c",
-      "title": "Ozdoby świąteczne na podłaźniczkę",
-      "date": "2026-12-05",
-      "time": "12:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Ozdoby-swiateczne-na-podlazniczke,w,43999"
-    },
-    {
-      "id": "auto-11b70bd9a0fadb9444adf0d5",
-      "title": "Warsztaty mikołajkowe",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Warsztaty-mikolajkowe,w,43981"
-    },
-    {
-      "id": "auto-81c7bd0be625433042cb864e",
-      "title": "Gdańska Choinka",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Gdanska-Choinka,w,43982"
-    },
-    {
-      "id": "auto-e1776f09738c9be557b23d23",
-      "title": "JANUSZ RADEK – SERWUS MADONNA",
-      "date": "2026-12-05",
-      "time": "18:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/JANUSZ-RADEK-SERWUS-MADONNA,w,43818"
-    },
-    {
-      "id": "auto-d181b7ecc724a9bc43ad12c9",
-      "title": "Kino IKM: Przez ścianę",
-      "date": "2026-12-05",
-      "time": "18:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Kino-IKM-Przez-sciane,w,44000"
-    },
-    {
-      "id": "auto-b695dcd442c89d4cb50da8dc",
-      "title": "Łukasz Reks: A Little Christmas Magic",
-      "date": "2026-12-05",
-      "time": "18:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Lukasz-Reks-A-Little-Christmas-Magic,w,44012"
-    },
-    {
-      "id": "auto-8e38ebd39f963905eeef3b46",
-      "title": "Światłość ze światłości. Koncert z dyrygentem gościnnym Stephenem Laytonem",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Swiatlosc-ze-swiatlosci-Koncert-z-dyrygentem-goscinnym-Stephenem-Laytonem,w,43869"
-    },
-    {
-      "id": "auto-af8f5a0252dcc71aa5fc38b2",
-      "title": "Ralph Kaminski - Góra",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Ralph-Kaminski-Gora,w,43937"
-    },
-    {
-      "id": "auto-1666767b1a3ab47c80a5fe49",
-      "title": "Międzynarodowy Bałtycki Konkurs Pianistyczny",
-      "date": "2026-12-05",
-      "time": "уточняется",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Miedzynarodowy-Baltycki-Konkurs-Pianistyczny,w,43889"
-    },
-    {
-      "id": "auto-4b64aed340753c244b8aeeb2",
-      "title": "Charytatywny Jarmark Św. Mikołaja",
-      "date": "2026-12-05",
-      "time": "уточняется",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Charytatywny-Jarmark-Sw-Mikolaja,w,43921"
-    },
-    {
-      "id": "auto-43df5ed8a9a37d8eaf418784",
-      "title": "Mikołajkowy Festiwal Squishy",
-      "date": "2026-12-06",
-      "time": "10:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Mikolajkowy-Festiwal-Squishy,w,44019"
-    },
-    {
-      "id": "auto-1483dedb718dd196f2108cba",
-      "title": "Świąteczna pracownia | Mikołajki w ECS",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Swiateczna-pracownia-Mikolajki-w-ECS,w,43898"
-    },
-    {
-      "id": "auto-7ab0c6f712cd679bb611ffa3",
-      "title": "Zimowe Klimaty",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Zimowe-Klimaty,w,43950"
-    },
-    {
-      "id": "auto-e6264a4ae8260129b6639088",
-      "title": "Mikołajki w CH Osowa",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Mikolajki-w-CH-Osowa,w,44046"
-    },
-    {
-      "id": "telegram-1001596565827-182320-2026-12-06",
-      "title": "✨ СЕНСОРНАЯ ПЕРЕЗАГРУЗКА ✨",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "place": "Gdańsk / Trójmiasto",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": true,
-      "tags": [
-        "Telegram",
-        "автосбор"
-      ],
-      "description": "✨ СЕНСОРНАЯ ПЕРЕЗАГРУЗКА ✨ Приглашаею на уютную женскую встречу в компании интегративного нутрициолога и ароматерапевта! Поговорим об анатомии удовольствия и попробуем разобраться, где же находится та самая «панель управления» нашим восприятием жизни. Разбудим все пять чувств с помощью простых, но действенных сенсорных практик. Минимум теории — максимум ощущений и открытий! ☕️ Вас ждут праздничная атмосфера, душевные разговоры, полезные вкусняшки и согревающие напитки. Не обойдётся и без приятных бонусов! Порадуйте своего внутреннего ребёнка и откройте привычный мир заново! 💫 📅 Дата: 6 декабря 2026 года ⏰️ Время: 12:00 📍 Место: Łódzka 65, Gdańsk 🎟 Стоимость участия: 150 zł 📩 Запись в личных сообщениях Встреча камерная, количество мест ограничено!",
-      "source": "https://t.me/c/596565827/182320"
-    },
-    {
-      "id": "auto-4cd19a1710bb4d5e06cbdc87",
-      "title": "Spotkanie ze Świętym Mikołajem w Hali Targowej",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Spotkanie-ze-Swietym-Mikolajem-w-Hali-Targowej,w,43979"
-    },
-    {
-      "id": "auto-4ba94271873ed1694730d169",
-      "title": "Dekorowanie pierników",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Dekorowanie-piernikow,w,43983"
-    },
-    {
-      "id": "auto-a54400e105fa2b779ba09df1",
-      "title": "Mikołajki w Forum Gdańsk",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Mikolajki-w-Forum-Gdansk,w,44022"
-    },
-    {
-      "id": "auto-1b58f75dc111e1468ec54289",
-      "title": "Elfik Zwiadowca komponuje Święta",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Elfik-Zwiadowca-komponuje-Swieta,w,44003"
-    },
-    {
-      "id": "auto-492759c71729b0763a25d071",
-      "title": "Teatr w blasku choinki | Mikołajki ECS",
-      "date": "2026-12-06",
-      "time": "12:30",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Teatr-w-blasku-choinki-Mikolajki-ECS,w,43899"
-    },
-    {
-      "id": "auto-8913269f67d4ba1a356f14f6",
-      "title": "Ceramiczne skrzaty | Mikołajki ECS",
-      "date": "2026-12-06",
-      "time": "12:30",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Ceramiczne-skrzaty-Mikolajki-ECS,w,43900"
-    },
-    {
-      "id": "auto-b86c63d0275fc0702fbdfec3",
-      "title": "Piernikowa rodzina | Mikołajki w ECS",
-      "date": "2026-12-06",
-      "time": "12:30",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Piernikowa-rodzina-Mikolajki-w-ECS,w,43901"
-    },
-    {
-      "id": "auto-eb2e54937d9ef29fe3cba0cc",
-      "title": "\"Szelmostwa Lisa Witalisa\" z tłumaczeniem na ukraiński",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Szelmostwa-Lisa-Witalisa-z-tlumaczeniem-na-ukrainski,w,43962"
-    },
-    {
-      "id": "auto-79738ca70392690f3fa1d85b",
-      "title": "III Osowski Jarmark Świąteczny",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/III-Osowski-Jarmark-Swiateczny,w,43969"
-    },
-    {
-      "id": "auto-74072dcf5640c81d5fc5e872",
-      "title": "Magiczna Gwiazdka zwierzaków | Mikołajki w ECS",
-      "date": "2026-12-06",
-      "time": "13:30",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Magiczna-Gwiazdka-zwierzakow-Mikolajki-w-ECS,w,43902"
-    },
-    {
-      "id": "auto-1f0e69fd89ff947946e69ea4",
-      "title": "Czytanie mikołajkowe z widokiem na Jarmark Bożonarodzeniowy",
-      "date": "2026-12-06",
-      "time": "16:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Czytanie-mikolajkowe-z-widokiem-na-Jarmark-Bozonarodzeniowy,w,43960"
-    },
-    {
-      "id": "auto-132b4e21d3c1c3e2cc24faa5",
-      "title": "Baśń na Cztery Smyczki - Dziadek do Orzechów",
-      "date": "2026-12-06",
-      "time": "16:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Basn-na-Cztery-Smyczki-Dziadek-do-Orzechow,w,44020"
-    },
-    {
-      "id": "auto-b4e2a515702b78eeb7615c69",
-      "title": "Szukamy stajenki",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Szukamy-stajenki,w,44042"
-    },
-    {
-      "id": "auto-6219f6aea8eaf2e0e6d38199",
-      "title": "Mikołajkowa Aukcja Charytatywna ASP \"Razem możemy więcej\"",
-      "date": "2026-12-06",
-      "time": "18:00",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Mikolajkowa-Aukcja-Charytatywna-ASP-Razem-mozemy-wiecej,w,43963"
-    },
-    {
-      "id": "auto-5e3d6df42d35d571764fa5a4",
-      "title": "Charytatywny Jarmark Św. Mikołaja",
-      "date": "2026-12-06",
-      "time": "уточняется",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Charytatywny-Jarmark-Sw-Mikolaja,w,43921"
-    },
-    {
-      "id": "auto-4657a02938eaa75c2fa09924",
-      "title": "35. Euroshorts 2026",
-      "date": "2026-12-06",
-      "time": "уточняется",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/35-Euroshorts-2026,w,43919"
-    },
-    {
-      "id": "auto-a468e6f8a5c275488fc420df",
-      "title": "Weekend mikołajkowy w Windzie",
-      "date": "2026-12-06",
-      "time": "уточняется",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Weekend-mikolajkowy-w-Windzie,w,43980"
-    },
-    {
-      "id": "auto-06c83337f1c5cb8d9fc7504b",
-      "title": "Mikołajki w Kinie IKM",
-      "date": "2026-12-06",
-      "time": "уточняется",
-      "place": "Gdańsk",
-      "area": "Gdańsk / Trójmiasto",
-      "free": false,
-      "price": "уточняется",
-      "solo": true,
-      "outdoor": false,
-      "registration": false,
-      "tags": [
-        "городской календарь",
-        "автосбор"
-      ],
-      "description": "Официальная карточка события на портале города Гданьска.",
-      "source": "https://www.gdansk.pl/wydarzenia/Mikolajki-w-Kinie-IKM,w,44044"
-    },
     {
       "id": "auto-ba20794a72020457a274c9b8",
       "title": "Ozdoby świąteczne na podłaźniczkę",
@@ -1047,6 +325,63 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Gdanska-premiera-spektaklu-fotoalbum,w,44040"
+    },
+    {
+      "id": "auto-bbd62b5ee156addd7c788e35",
+      "title": "FRANK SINATRA SHOW",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/FRANK-SINATRA-SHOW,w,43634"
+    },
+    {
+      "id": "auto-e6a4341ff5cdf45e2736a73d",
+      "title": "Doroczny Koncert Bożonarodzeniowy",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Doroczny-Koncert-Bozonarodzeniowy,w,44001"
+    },
+    {
+      "id": "auto-26781ca4775ce044c0a74f75",
+      "title": "Gdańska Wigilia",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Gdanska-Wigilia,w,43992"
     }
   ]
 }
