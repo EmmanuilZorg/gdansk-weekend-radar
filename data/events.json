@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "08.12.2026, 03:02",
+    "lastChecked": "08.12.2026, 19:30",
     "weekend": "12–13 декабря 2026 и 19–20 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
-    "sourcesChecked": 13,
-    "newEvents": 4,
+    "sourcesChecked": 14,
+    "newEvents": 0,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -16,6 +16,11 @@
         "name": "Open House Worldwide Gdańsk",
         "status": 200,
         "parser": "json-ld-events-only"
+      },
+      {
+        "name": "Open House Worldwide Gdańsk",
+        "status": "error",
+        "error": "TypeError: terminated"
       },
       {
         "name": "Telegram Aktualności Trójmiasto",
