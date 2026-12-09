@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "08.12.2026, 19:30",
+    "lastChecked": "09.12.2026, 12:26",
     "weekend": "12–13 декабря 2026 и 19–20 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
-    "sourcesChecked": 14,
-    "newEvents": 0,
+    "sourcesChecked": 13,
+    "newEvents": 8,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -16,11 +16,6 @@
         "name": "Open House Worldwide Gdańsk",
         "status": 200,
         "parser": "json-ld-events-only"
-      },
-      {
-        "name": "Open House Worldwide Gdańsk",
-        "status": "error",
-        "error": "TypeError: terminated"
       },
       {
         "name": "Telegram Aktualności Trójmiasto",
@@ -54,7 +49,7 @@
       },
       {
         "name": "Eventbrite — события в Gdańsk",
-        "status": 200,
+        "status": 405,
         "parser": "eventbrite-local-only"
       },
       {
@@ -102,6 +97,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Zdrowie-pod-Kontrola,w,44050"
+    },
+    {
+      "id": "auto-cf86f279f0150b08f7853670",
+      "title": "Maria Orłowska-Gabryś. Mistrzowie ilustracji na Oruni",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Maria-Orlowska-Gabrys-Mistrzowie-ilustracji-na-Oruni,w,44055"
     },
     {
       "id": "auto-ba20794a72020457a274c9b8",
@@ -161,6 +175,63 @@
       "source": "https://www.gdansk.pl/wydarzenia/Odznaka-Solidarnosci-i-Praw-Czlowieka-ECS,w,44028"
     },
     {
+      "id": "auto-99b8e4fafd6dd68131e085ab",
+      "title": "Rozmowa z Zofią de Ines",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Rozmowa-z-Zofia-de-Ines,w,44061"
+    },
+    {
+      "id": "auto-d7e8a5b2878c3ef7682e59cd",
+      "title": "Maciej Siembieda z powieścią \"Posusz\"",
+      "date": "2026-12-12",
+      "time": "16:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Maciej-Siembieda-z-powiescia-Posusz,w,44057"
+    },
+    {
+      "id": "auto-38c232c9b71969253b68fd20",
+      "title": "Odkryj Smaki Hali",
+      "date": "2026-12-12",
+      "time": "16:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Odkryj-Smaki-Hali,w,44064"
+    },
+    {
       "id": "auto-85c06b8cbed89f726ad95b7b",
       "title": "Świąteczne dekorowanie pierników",
       "date": "2026-12-12",
@@ -178,6 +249,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Swiateczne-dekorowanie-piernikow,w,43986"
+    },
+    {
+      "id": "auto-8fab87bead20b1ed32ff976f",
+      "title": "Świąteczna premiera książki \"Dawka czyni truciznę\"",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Swiateczna-premiera-ksiazki-Dawka-czyni-trucizne,w,44058"
     },
     {
       "id": "auto-03dbc320caac5649d9053079",
@@ -216,6 +306,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Alicja-Majewska-Wlodzimierz-Korcz,w,43974"
+    },
+    {
+      "id": "auto-106d17b55ca4c90d2ebd2f1d",
+      "title": "Zimowe Brzmienia: Igor Kisiel piano set",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Zimowe-Brzmienia-Igor-Kisiel-piano-set,w,44054"
     },
     {
       "id": "auto-69ca255ccd1eef0f31507e4b",
@@ -330,6 +439,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Pojdzmy-wszyscy-wspolne-koledowanie,w,43977"
+    },
+    {
+      "id": "auto-7eede644165e627a69d085b5",
+      "title": "Śnieżne Opowieści: Krystyna Gedzik",
+      "date": "2026-12-13",
+      "time": "16:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Sniezne-Opowiesci-Krystyna-Gedzik,w,44053"
     },
     {
       "id": "auto-ef1a6cccd6860ace73875c38",
@@ -463,6 +591,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Gdanska-Wigilia,w,43992"
+    },
+    {
+      "id": "auto-76956cf3e2937b5f57ad1680",
+      "title": "Targi polskiego designu i rzemiosła SHOP LOCAL",
+      "date": "2026-12-20",
+      "time": "уточняется",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Targi-polskiego-designu-i-rzemiosla-SHOP-LOCAL,w,44065"
     }
   ]
 }
