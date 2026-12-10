@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "10.12.2026, 04:04",
+    "lastChecked": "10.12.2026, 23:47",
     "weekend": "12–13 декабря 2026 и 19–20 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
     "sourcesChecked": 13,
-    "newEvents": 0,
+    "newEvents": 1,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -496,6 +496,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Gdanska-premiera-spektaklu-fotoalbum,w,44040"
+    },
+    {
+      "id": "auto-694d80f2df1d2779883a9cb7",
+      "title": "Wernisaż wystawy \"Droga ku wolności\"",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Wernisaz-wystawy-Droga-ku-wolnosci,w,44068"
     },
     {
       "id": "auto-bbd62b5ee156addd7c788e35",
