@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "14.12.2026, 15:09",
+    "lastChecked": "15.12.2026, 14:57",
     "weekend": "19–20 декабря 2026 и 26–27 декабря 2026",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
     "sourcesChecked": 13,
-    "newEvents": 0,
+    "newEvents": 3,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -76,9 +76,28 @@
       }
     ],
     "targetWeekend": "2026-12-19 / 2026-12-20 / 2026-12-26 / 2026-12-27",
-    "removedEvents": 23
+    "removedEvents": 0
   },
   "events": [
+    {
+      "id": "auto-3aa05326975e9839fc4f4fa2",
+      "title": "Świąteczna Harmonia: Sing.On",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Swiateczna-Harmonia-Sing-On,w,44083"
+    },
     {
       "id": "auto-bbd62b5ee156addd7c788e35",
       "title": "FRANK SINATRA SHOW",
@@ -156,6 +175,25 @@
       "source": "https://www.eventbrite.co.uk/e/80s-90s-over-30s-daytime-clubbing-gdansk-tickets-2003779499423"
     },
     {
+      "id": "auto-4cb6a5c874f95201d9872cfb",
+      "title": "\"Forum Życzeń\" dla dzieci w Forum Gdańsk",
+      "date": "2026-12-19",
+      "time": "уточняется",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Forum-Zyczen-dla-dzieci-w-Forum-Gdansk,w,44088"
+    },
+    {
       "id": "auto-26781ca4775ce044c0a74f75",
       "title": "Gdańska Wigilia",
       "date": "2026-12-20",
@@ -211,6 +249,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Targi-polskiego-designu-i-rzemiosla-SHOP-LOCAL,w,44065"
+    },
+    {
+      "id": "auto-6ea9f43a99fbdfdf23272a6e",
+      "title": "\"Forum Życzeń\" dla dzieci w Forum Gdańsk",
+      "date": "2026-12-20",
+      "time": "уточняется",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Forum-Zyczen-dla-dzieci-w-Forum-Gdansk,w,44088"
     }
   ]
 }
