@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "22.12.2026, 01:38",
+    "lastChecked": "22.12.2026, 15:04",
     "weekend": "26–27 декабря 2026 и 2–3 января 2027",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
     "sourcesChecked": 13,
-    "newEvents": 0,
+    "newEvents": 1,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -44,7 +44,7 @@
       },
       {
         "name": "POLMIC",
-        "status": 403,
+        "status": 200,
         "parser": "json-ld-events-only"
       },
       {
@@ -79,6 +79,25 @@
     "removedEvents": 0
   },
   "events": [
+    {
+      "id": "auto-f6ed7650a3738cd576804912",
+      "title": "DeZetPiano i Michał Sasinowski",
+      "date": "2026-12-27",
+      "time": "16:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/DeZetPiano-i-Michal-Sasinowski,w,44110"
+    },
     {
       "id": "auto-78c790e381500491adb2c746",
       "title": "Filmowe Podsumowanie Roku 2026",
