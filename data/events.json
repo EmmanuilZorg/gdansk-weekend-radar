@@ -1,11 +1,11 @@
 {
   "meta": {
-    "lastChecked": "28.12.2026, 23:30",
+    "lastChecked": "29.12.2026, 08:10",
     "weekend": "2–3 января 2027 и 9–10 января 2027",
     "lastRun": "github-actions",
     "message": "Подборка собрана из открытых источников. Автоматический сбор обновляет события и не заменяет проверку первоисточника.",
     "sourcesChecked": 13,
-    "newEvents": 0,
+    "newEvents": 1,
     "sourceStatus": [
       {
         "name": "Официальный календарь Gdańsk.pl",
@@ -49,7 +49,7 @@
       },
       {
         "name": "Eventbrite — события в Gdańsk",
-        "status": 200,
+        "status": 405,
         "parser": "eventbrite-local-only"
       },
       {
@@ -97,6 +97,25 @@
       ],
       "description": "Официальная карточка события на портале города Гданьска.",
       "source": "https://www.gdansk.pl/wydarzenia/Tribute-to-Frank-Sinatra,w,44103"
+    },
+    {
+      "id": "auto-a284a06cdd79b7fd47fd9674",
+      "title": "Wieczór Tango Nuevo",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "place": "Gdańsk",
+      "area": "Gdańsk / Trójmiasto",
+      "free": false,
+      "price": "уточняется",
+      "solo": true,
+      "outdoor": false,
+      "registration": false,
+      "tags": [
+        "городской календарь",
+        "автосбор"
+      ],
+      "description": "Официальная карточка события на портале города Гданьска.",
+      "source": "https://www.gdansk.pl/wydarzenia/Wieczor-Tango-Nuevo,w,44104"
     }
   ]
 }
